@@ -1,30 +1,30 @@
-# num1 = int(input("Ener the number:"))
-# num2 = int (input("Enter the numbe:"))
+num1 = int(input("Ener the number:"))
+num2 = int (input("Enter the numbe:"))
 
-# operator =input("Eneter operat")
+operator =input("Eneter operat")
 
-# match operator:
-#     case"+":
-#         print("sum is ", num1 + num2)
-#     case "-":
-#         print("difference is",num1 - num2) 
-#     case "*":
-#         print("Product is", num1 * num2)
-#     case "/":
-#         print("Quotient is",num1 / num2)
-#     case  _:
-#         print("Enter the valid operator")
+match operator:
+    case"+":
+        print("sum is ", num1 + num2)
+    case "-":
+        print("difference is",num1 - num2) 
+    case "*":
+        print("Product is", num1 * num2)
+    case "/":
+        print("Quotient is",num1 / num2)
+    case  _:
+        print("Enter the valid operator")
 
 
-# rent = int(input("Enter your hostel /flat rent:"))
-# food = int(input("Enter the amount of the food ordered: "))
-# electricity_speed =int(input("Enter your totel electricity speed: "))
-# charge_per_unit =int(input("Enter the charge per unit: "))
-# persons= int(input("Enter the number of persons living in room/flat: "))
-# total_bill= electricity_speed*charge_per_unit
+rent = int(input("Enter your hostel /flat rent:"))
+food = int(input("Enter the amount of the food ordered: "))
+electricity_speed =int(input("Enter your totel electricity speed: "))
+charge_per_unit =int(input("Enter the charge per unit: "))
+persons= int(input("Enter the number of persons living in room/flat: "))
+total_bill= electricity_speed*charge_per_unit
 
-# output= (food+rent+total_bill)//persons
-# print("Each persons will pay: ",output)
+output= (food+rent+total_bill)//persons
+print("Each persons will pay: ",output)
 
 import random
 item_list =["Rock","paper","scissor"]
@@ -54,14 +54,14 @@ elif user_choice=="Scissor":
         print("Rock semshes scissor,computer win")            
 
 
-# predefined_username= "abhinandan"
-# predefined_password= "pass101"
+predefined_username= "abhinandan"
+predefined_password= "pass101"
 
-# username=input("Enter the user name: ")
-# password=input("enter the password: ")
+username=input("Enter the user name: ")
+password=input("enter the password: ")
 
-# if username == predefined_username:
-#     if password==predefined_password:
-#         print("Welcome Login was succesful")
-#     else:
-#         print("Incorrect password")    
+if username == predefined_username:
+    if password==predefined_password:
+        print("Welcome Login was succesful")
+    else:
+        print("Incorrect password")    
